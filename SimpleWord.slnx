@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SimpleWord/SimpleWord.vcxproj" Id="20f7bdff-c73a-49f5-a6fd-22a7b1f35ac0" />
+</Solution>
